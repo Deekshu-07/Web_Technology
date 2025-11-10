@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.bg-primary {
+    background-color: #28a745 !important; /* Example color, adjust as needed */
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}

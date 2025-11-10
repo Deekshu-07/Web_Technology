@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavorCloud - Menu</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">FlavorCloud</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Order Tracking</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Admin Panel</a>
+                    </li>
+                </ul>
+                <div class="d-flex">
+                    <button class="btn btn-outline-light position-relative" id="cart-button">
+                        Cart
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count">
+                            0
+                            <span class="visually-hidden">items in cart</span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5 bg-primary text-white text-center">
+        <div class="container">
+            <h1 class="display-4">FlavorCloud</h1>
+            <p class="lead">Your Culinary Journey</p>
+        </div>
+    </header>
+
+    <div class="container mt-4">
+        <h2 class="mb-4">Our Menu</h2>
+        <div class="input-group mb-3">
+            <input type="text" class="form-control" placeholder="Search food items..." id="search-input">
+            <button class="btn btn-outline-secondary" type="button">Search</button>
+        </div>
+
+        <ul class="nav nav-tabs mb-4" id="categoryTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="all-tab" data-bs-toggle="tab" data-bs-target="#all" type="button" role="tab" aria-controls="all" aria-selected="true">All</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="appetizers-tab" data-bs-toggle="tab" data-bs-target="#appetizers" type="button" role="tab" aria-controls="appetizers" aria-selected="false">Appetizers</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="main-courses-tab" data-bs-toggle="tab" data-bs-target="#main-courses" type="button" role="tab" aria-controls="main-courses" aria-selected="false">Main Courses</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="desserts-tab" data-bs-toggle="tab" data-bs-target="#desserts" type="button" role="tab" aria-controls="desserts" aria-selected="false">Desserts</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="drinks-tab" data-bs-toggle="tab" data-bs-target="#drinks" type="button" role="tab" aria-controls="drinks" aria-selected="false">Drinks</button>
+            </li>
+        </ul>
+
+        <div class="tab-content" id="categoryTabsContent">
+            <div class="tab-pane fade show active" id="all" role="tabpanel" aria-labelledby="all-tab">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="food-items-container">
+                    <!-- Food items will be dynamically loaded here by JavaScript -->
+                </div>
+            </div>
+            <div class="tab-pane fade" id="appetizers" role="tabpanel" aria-labelledby="appetizers-tab">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="appetizers-container"></div>
+            </div>
+            <div class="tab-pane fade" id="main-courses" role="tabpanel" aria-labelledby="main-courses-tab">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="main-courses-container"></div>
+            </div>
+            <div class="tab-pane fade" id="desserts" role="tabpanel" aria-labelledby="desserts-tab">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="desserts-container"></div>
+            </div>
+            <div class="tab-pane fade" id="drinks" role="tabpanel" aria-labelledby="drinks-tab">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="drinks-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS and Popper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
